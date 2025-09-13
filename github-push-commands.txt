@@ -1,0 +1,16 @@
+# GitHub 푸시 명령어 (저장소 생성 후 실행하세요)
+
+# 1. 현재 디렉토리로 이동
+cd /home/user/webapp
+
+# 2. 리모트 저장소 설정 (YOUR_REPO_URL을 실제 URL로 변경)
+git remote set-url origin https://github.com/Jong2E/smart-calendar-ai.git
+
+# 3. GitHub에 푸시
+git push -u origin main
+
+# 선택사항: 브랜치 확인
+git branch -a
+
+# 선택사항: 리모트 확인  
+git remote -v
