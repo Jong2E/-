@@ -1,0 +1,35 @@
+{
+  "name": "smart-calendar-app",
+  "version": "1.0.0",
+  "description": "AI-powered calendar management system with natural language processing",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "calendar",
+    "ai",
+    "gemini",
+    "schedule",
+    "natural-language"
+  ],
+  "author": "Smart Calendar Team",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.15.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.4",
+    "pm2": "^6.0.10"
+  }
+}
